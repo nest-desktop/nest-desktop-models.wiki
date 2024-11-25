@@ -1,6 +1,13 @@
 - Izhikevich
 - LIFBox
-- states a,b,z ?
+- States
+-	z – recurrent spikes
+-	v – membrane voltage
+-	u – membrane recovery variable
+-	i – input current 
+-	a – membrane potential adaption factor
+-	b – threshold adaption factor (LSNN)
+
 - what is alpha ? - hyper parameter to use in surrogate gradient computation
 - first input can we give a state?
 - What for values should be in **kwargs for LSNN? - dt - time step to use in integration
