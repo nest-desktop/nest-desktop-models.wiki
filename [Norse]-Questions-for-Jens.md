@@ -13,3 +13,5 @@
 - What for values should be in **kwargs for LSNN? - dt - time step to use in integration
 - what for a range should we use for beta in LSNN?
 - What is adjoint? to calculate gradients of LSNN parameters during training ?
+- Ranges for the paramter values
+- IAF - have no record_states keyword argument
